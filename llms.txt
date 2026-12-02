@@ -1,7 +1,7 @@
 # Mirror Kaleidoscope · Photo Motion · MotionGit .motion
 
 Template and full package: https://motiongit.com/@prism-studio/visual-art-h-kaleido
-Version: 2.6.6
+Version: 2.6.7
 Demo available. Check the official page for current download availability.
 
 Declared runtime profile: html-canvas/1.

@@ -3,7 +3,7 @@
 将两张照片镜像成旋转的十二分段万花筒，经扩张圆环转场再展开原图，适合视觉主题片。
 
 模板与完整下载: https://motiongit.com/@prism-studio/visual-art-h-kaleido
-版本: 2.6.6
+版本: 2.6.7
 Demo 已公开，下载开放状态以官网为准。
 
 ## 技术资料

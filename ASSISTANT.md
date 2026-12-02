@@ -3,7 +3,7 @@
 Mirror two photos into a rotating twelve-segment kaleidoscope, transition through expanding rings and unfold the originals.
 
 Template & full download: https://motiongit.com/@prism-studio/visual-art-h-kaleido
-Version: 2.6.6
+Version: 2.6.7
 Demo available. Check the official page for current download availability.
 
 ## Technical reference
